@@ -73,3 +73,8 @@ msgstr "ในนี้มืดเกินไป\nไม้กระดาน�
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "ช่างหวานและเป็นระเบียบ!\nทั้งสีส้ม ทั้งสีดำ และปีกพวกนั้น!\nณ จุดที่รวงใหญ่ที่สุด\nจงนำพาคู่หนึ่งมาขับร้อง!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "พวกที่แฉะที่สุดในหนองบึง\nครีบเต็มตัว แถมกัดเจ็บนัก!\nมาช่วยกันจัดระเบียบพวกมัน\nให้ทุกตัวยืนตรงเป็นหลัก!"
